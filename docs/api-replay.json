@@ -1,0 +1,10 @@
+{
+  "mode": "Local HTTP with simulated TMS",
+  "checked": 300,
+  "requests": 814,
+  "expectedWrites": 224,
+  "lost": 224,
+  "posts": 448,
+  "uniqueWrites": 224,
+  "duplicates": 0
+}

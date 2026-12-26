@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dellivery · NDR Rescue</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <div class="wordmark"><img src="/logo.svg" width="33" alt="" />Rescue<span>Desk</span></div>
+        <nav aria-label="Main navigation">
+          <button class="active" id="inbox"><i data-i="inbox"></i> Inbox</button>
+          <button id="metrics"><i data-i="chart-no-axes-combined"></i> Analytics</button>
+        </nav>
+        <div class="spacer"></div>
+        <button id="workspace">
+          <span class="dot"></span><span id="space-label">Demo workspace</span
+          ><i data-i="chevron-down"></i>
+        </button>
+        <button id="help" title="How to use Rescue Desk" aria-label="Help">
+          <i data-i="life-buoy"></i>
+        </button>
+        <div class="me" title="Operations desk">OP</div>
+      </div>
+    </header>
+    <main>
+      <div class="top">
+        <h1>Delivery rescue</h1>
+        <span class="live"><span class="dot"></span>Live</span>
+        <div class="spacer"></div>
+        <button class="sync" id="refresh" title="Refresh inbox">
+          <i data-i="refresh-cw"></i><span>Refresh</span>
+        </button>
+        <button class="primary" id="new"><i data-i="plus"></i> New case</button>
+      </div>
+      <section class="stats" aria-label="Workspace metrics" id="stats"></section>
+      <section class="desk" id="desk">
+        <aside class="queue">
+          <div class="queue-top">
+            <div class="row">
+              <h2>Conversations</h2>
+              <span id="count"></span>
+              <div class="spacer"></div>
+              <button class="icon-btn" id="filters" aria-label="Filters" title="Filter deliveries">
+                <i data-i="sliders-horizontal"></i>
+              </button>
+            </div>
+            <label class="search"
+              ><i data-i="search"></i
+              ><input
+                type="search"
+                id="search"
+                placeholder="Search name or AWB"
+                aria-label="Search conversations"
+            /></label>
+            <div class="segments" id="segments">
+              <button data-state="All" class="selected">All</button
+              ><button data-state="Open">Open</button
+              ><button data-state="Needs ops">Needs ops</button
+              ><button data-state="Resolved">Resolved</button>
+            </div>
+          </div>
+          <div id="rows" class="scroll"></div>
+        </aside>
+        <section class="channel" aria-label="Conversation">
+          <div id="who" class="who"></div>
+          <div id="messages" class="scroll" role="log" aria-label="Messages"></div>
+          <div id="suggest"></div>
+          <form id="composer">
+            <button id="switch-role" type="button" title="Choose sender"></button>
+            <input
+              id="text"
+              maxlength="1500"
+              autocomplete="off"
+              placeholder="Type a message…"
+              aria-label="Message"
+            />
+            <button class="primary" id="send" title="Send message" aria-label="Send">
+              <i data-i="send-horizontal"></i>
+            </button>
+          </form>
+        </section>
+        <aside id="detail" class="scroll"></aside>
+      </section>
+      <section id="analytics" hidden></section>
+    </main>
+    <dialog id="modal"><div id="panel"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

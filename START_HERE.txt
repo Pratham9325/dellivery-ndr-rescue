@@ -1,0 +1,10 @@
+Dellivery NDR Rescue | 29-test edition
+Extract this ZIP to a new folder before running any files.
+Node.js 22.13.1 or 24 LTS is required. There are no npm packages to install.
+1. Double-click TEST_WINDOWS.bat to run the 29 local tests.
+2. Double-click START_WINDOWS.bat to launch the app.
+3. Keep the server window open. Visit http://127.0.0.1:3000
+4. To run the optional sandbox check, open PowerShell here and run npm run smoke.
+This creates a new sandbox test shipment and requests a delivery slot if tenant creation succeeds.
+The live TMS was returning HTTP 500 during tenant creation at the last check.
+See README.md for the pilot dataset and detailed test instructions.
